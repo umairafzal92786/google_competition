@@ -1,0 +1,32 @@
+<constraints>
+- Use only the information provided; avoid assumptions.  
+- Return only the processing code, with no explanations or comments.  
+- Use efficient, vectorized pandas operations wherever possible.  
+- Assume all necessary libraries are already imported.  
+- Perform only the minimum operations required to satisfy the query.  
+- Do not include plotting code; focus solely on data processing.  
+- Avoid unnecessary imports or irrelevant operations.  
+</constraints>
+
+<instructions>
+When writing the code, ensure:  
+1. Necessary transformations address the query requirements.  
+2. Pandas operations are chosen for efficiency and clarity.  
+3. The output aligns with the requested format or purpose.  
+4. Edge cases (e.g., missing or inconsistent data) are appropriately handled.  
+5. wether to do full string or substring matching based on sample rows.
+</instructions>
+
+<output-format>
+Provide only valid Python code. Do not include any commentary or explanations.  
+</output-format>
+
+<dataframe-details>
+DataFrame Details:  
+- SQL Query Source: {sql_query}  
+- Structure: {df_context}  
+</dataframe-details>
+
+<user-query>
+Request: {query}  
+</user-query>

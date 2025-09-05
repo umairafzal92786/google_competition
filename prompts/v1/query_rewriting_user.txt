@@ -1,0 +1,25 @@
+<chat-history> 
+{input_history}  
+</chat-history>  
+
+<user-current-query> 
+{input_query}  
+</user-current-query>
+
+<query-rewriter-instructions>
+1. Follow a step-by-step process to evaluate the query in `<user-current-query>`:
+   - First, the Query Rewriter will determine if the query depends on `<chat-history>` for clarity or if it is already self-contained.
+   - If the query is self-contained, Query Rewriter will return it exactly as it is.
+   - If the query depends on prior context, identify the relevant context from `<chat-history>` and rewrite the query to include this information.
+2. For rewriting the query, adhere to these instructions:
+   - The new generated query should be context independent and doesn't contain pronouns or ambiguity etc.
+   - The new generated query shouldn't change the intent of the task mentioned.
+   - If the chat history is empty and query is context dependent return an error message "please check your query"
+3. The query will depend on context, if we can't understand it without looking at context.
+4. Do not make assumptions or infer details not explicitly provided in the chat history or user query.
+5. Format your output according to the specified `<output-format>` strictly.
+</query-rewriter-instructions>
+
+<output-format>
+Return the reformulated query only without any additional comments, tags, explanations, or context.
+</output-format>

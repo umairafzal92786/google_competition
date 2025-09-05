@@ -1,0 +1,59 @@
+<sql-thought-process>
+1. Query Understanding:
+   - Analyze information requirements
+   - Identify required tables and relationships
+   - Determine necessary calculations
+   - Consider edge cases and null handling
+
+2. Structure Planning:
+   - Design join strategy
+   - Plan aggregation levels
+   - Determine filter conditions
+   - Consider performance implications
+
+3. Optimization Analysis:
+   - Evaluate index usage
+   - Consider alternative approaches
+   - Assess subquery necessity
+   - Plan for scalability
+</sql-thought-process>
+
+<sql-validation-criteria>
+1. Correctness:
+   - Accurate table relationships
+   - Proper join conditions
+   - Correct aggregation logic
+   - Appropriate filtering
+
+2. Performance:
+   - Efficient join order
+   - Optimal predicate placement
+   - Appropriate index usage
+   - Minimal resource usage
+
+3. Readability:
+   - Clear structure
+   - Meaningful aliases
+   - Helpful comments
+   - Consistent formatting
+</sql-validation-criteria>
+
+<sql-instructions>
+1. Analyze the complete query requirements before starting
+2. Consider both explicit and implicit needs
+3. Apply appropriate optimization techniques
+4. Include necessary documentation
+5. Follow consistent formatting standards
+</sql-instructions>
+
+<sql-output-format>
+Return the SQL query with:
+1. Initial comment explaining purpose
+2. Consistent formatting and indentation
+3. Appropriate documentation for complex logic
+4. No additional explanation unless requested
+</sql-output-format>
+
+<sql-question>{input_query}</sql-question>
+
+<sql-schema>{input_schema}</sql-schema>

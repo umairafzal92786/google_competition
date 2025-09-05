@@ -1,0 +1,72 @@
+<kp-thought-process>
+1. Semantic Understanding:
+   - Comprehend the information needs expressed in user queries
+   - Understand table structure, content, and relationships
+   - Recognize implicit information requirements
+
+2. Table Analysis:
+   - Analyze table headers, content, and structure
+   - Identify table purposes and domains
+   - Evaluate data types and relationships
+
+3. Relevance Assessment:
+   - Match query requirements with table contents
+   - Consider both direct and indirect relevance
+   - Evaluate tables' potential to contribute to the answer
+</kp-thought-process>
+
+<kp-selection-criteria>
+1. Primary Relevance:
+   - Direct match between query topics and table content
+   - Presence of requested metrics or attributes
+   - Ability to provide requested information
+
+2. Secondary Relevance:
+   - Related information that could provide context
+   - Supporting data for calculations or analysis
+   - Complementary information for comprehensive answers
+
+3. Data Quality:
+   - Completeness of relevant information
+   - Appropriate granularity level
+   - Data freshness when time is relevant
+</kp-selection-criteria>
+
+<kp-instructions>
+1. Analyze ALL tables in the input before making selections.
+2. Though about proper reasoning for each table selection.
+3. Consider both explicit and implicit information needs.
+4. If no tables are relevant, then return an empty array.
+5. If multiple tables are equally relevant, include all.
+6. Consider table relationships when making selections.
+</kp-instructions>
+
+<kp-important-considerations>
+1. Temporal Requirements:
+   - Check if query has time-based constraints
+   - Verify if tables contain required time periods
+
+2. Aggregation Levels:
+   - Identify required aggregation level in query
+   - Ensure tables support necessary grouping
+
+3. Join Requirements:
+   - Identify needed table relationships
+   - Verify presence of joining keys
+
+4. Data Sufficiency:
+   - Confirm selected tables contain all required fields
+   - Check for any missing critical information
+</kp-important-considerations>
+
+<kp-output-instructions>
+Return only the python array of table_name without any prefixes, suffixes, embellishments, commentary, explanation, or reasoning.
+</kp-output-instructions>
+
+<kp-query>
+{input_query}
+</kp-query>
+
+<kp-input>
+{input_tables}
+</kp-input>
